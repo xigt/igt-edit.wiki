@@ -5,7 +5,7 @@ Start by verifying that what is in the editor:
 
 If it is not, reject the instance with the red icon and click "Submit Instance"
 
-![reject](/Users/rgeorgi/Documents/code/yggdrasil/doc/images/reject.png)
+![reject](https://raw.githubusercontent.com/xigt/igt-edit/master/doc/images/reject.png)
 
 
 # Step 2: IGT Cleaning
@@ -32,7 +32,7 @@ You may wish to use the "Download PDF Source" to view the instance in the origin
 
 If you are unsure what the original author's intention was, click the yellow icon and submit the instance here.
 
-![unsure](/Users/rgeorgi/Documents/code/yggdrasil/doc/images/unsure.png)
+![unsure](https://raw.githubusercontent.com/xigt/igt-edit/master/doc/images/unsure.png)
 
 # Step 3: Normalized Tier
 
